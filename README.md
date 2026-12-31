@@ -6,6 +6,13 @@ X Battery Widget is an independent Windows PC utility by Robert Tucker. It displ
 
 [Get X Battery Widget from the Microsoft Store](https://apps.microsoft.com/detail/9NJRQLQ5PPKX?hl=en-US&gl=US&cid=github_xbw_showcase) — see the Store for current pricing and availability.
 
+**Current release:** 1.0.1.0 — December 31, 2026. Corrected the Store installation and verified live controller battery readings after a fresh Store install.
+
+## Watch the demo
+
+- [X Battery Widget Demo](https://youtu.be/dptQK1vxD44) — full demonstration.
+- [X Battery Widget Short](https://youtube.com/shorts/KO0pGjVKx-s) — quick look at multiple controllers and pinning.
+
 ## Features
 
 - A separate battery bar and status for each detected compatible wireless controller.
@@ -39,6 +46,11 @@ Each detected device is displayed separately. The widget shows the battery perce
 Controller device identifiers, display names, connection status and battery readings are processed locally solely to show the current battery status. A temporary local snapshot supports the widget. The bundled reader exits shortly after the widget stops requesting updates. The app does not require an account, collect analytics, or transmit this information. Resetting or uninstalling the app removes local app data.
 
 ## Version history
+
+### 1.0.1.0 — December 31, 2026
+
+- Corrected the Microsoft Store package to resolve the initial launch issue.
+- Fresh Store installation and live readings verified; no change to existing features.
 
 ### 1.0.0.0 — Initial Store release, December 31, 2026
 
