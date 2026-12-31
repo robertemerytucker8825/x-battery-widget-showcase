@@ -1,5 +1,12 @@
 # X Battery Widget — Changelog
 
+## 1.0.1.0 — December 31, 2026
+
+- Fixed a Microsoft Store packaging issue that prevented the original release from launching correctly on some installations.
+- The corrected Store package includes the required application components and controller battery reader.
+- Verified a fresh installation of the Store-signed update, including live battery readings from two connected Xbox wireless controllers.
+- No changes to the widget's features or five-second refresh interval. Existing users should install the corrective update.
+
 ## 1.0.0.0 — December 31, 2026
 
 Initial Microsoft Store release for Windows 11 x64 PCs.
