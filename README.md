@@ -61,6 +61,12 @@ Controller device identifiers, display names, connection status and battery read
 
 See [CHANGELOG.md](CHANGELOG.md) for release notes.
 
+## Community announcements
+
+- [Reddit: ShowYourApp](https://www.reddit.com/r/ShowYourApp/comments/1yz4snf/i_built_x_battery_widget_to_keep_wireless/)
+- [Reddit: WeTalkSoftware](https://www.reddit.com/r/WeTalkSoftware/comments/1yz4tcs/building_a_game_bar_battery_monitor_without/)
+- [Discord announcement](https://discord.com/channels/1391523650120978572/1391523650120978575/1588665335526068285)
+
 ## Support
 
 [Discord community](https://discord.gg/eAJXY3XXMe) · [Developer profile](https://github.com/robertemerytucker8825). If you report an issue, include the Windows version, controller model and wireless connection type.
