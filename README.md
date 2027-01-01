@@ -65,6 +65,9 @@ See [CHANGELOG.md](CHANGELOG.md) for release notes.
 
 - [Reddit: ShowYourApp](https://www.reddit.com/r/ShowYourApp/comments/1yz4snf/i_built_x_battery_widget_to_keep_wireless/)
 - [Reddit: WeTalkSoftware](https://www.reddit.com/r/WeTalkSoftware/comments/1yz4tcs/building_a_game_bar_battery_monitor_without/)
+- [Reddit: sideprojects](https://www.reddit.com/r/sideprojects/comments/1yz4xjd/my_windows_gaming_side_project_a_pinned_battery/)
+- [Reddit: IMadeThis](https://www.reddit.com/r/IMadeThis/comments/1yz4yf0/i_made_a_little_windows_game_bar_widget_that/)
+- [Reddit: SideProject](https://www.reddit.com/r/SideProject/comments/1yz4ytn/a_small_batterystatus_overlay_for_pc_gamers_x/)
 - [Discord announcement](https://discord.com/channels/1391523650120978572/1391523650120978575/1588665335526068285)
 
 ## Support
